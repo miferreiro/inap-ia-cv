@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miguel Ferreiro - Currículum Vitae</title>
+    <meta name="description" content="Currículum vitae de Miguel Ferreiro, especialista en desarrollo frontend y optimización de sistemas en la Gerencia de Informática de la DGT.">
+    <meta name="keywords" content="desarrollo frontend, IA, optimización, UI/UX, DGT, Miguel Ferreiro">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <!-- Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+    <!-- Header / Navegación -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">MF</a>
+            <div class="nav__menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#hero" class="nav__link">Presentación</a></li>
+                    <li class="nav__item"><a href="#experiencia" class="nav__link">Experiencia</a></li>
+                    <li class="nav__item"><a href="#formacion" class="nav__link">Formación</a></li>
+                    <li class="nav__item"><a href="#habilidades" class="nav__link">Habilidades</a></li>
+                    <li class="nav__item"><a href="#proyectos" class="nav__link">Proyectos</a></li>
+                    <li class="nav__item"><a href="#contacto" class="nav__link">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="nav__actions">
+                <!-- Botón de cambio de tema -->
+                <i class='bx bx-moon change-theme' id="theme-button"></i>
+                <!-- Botones de idioma (funcionalidad simulada) -->
+                <div class="lang-switcher">
+                    <a href="#" class="lang-active">ES</a> | <a href="#">EN</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero / Presentación -->
+        <section class="hero section" id="hero">
+            <div class="hero__container container">
+                <div class="hero__image">
+                    <img src="assets/img/avatar.svg" alt="Avatar de Miguel Ferreiro" class="hero__img">
+                </div>
+                <div class="hero__content">
+                    <span class="hero__subtitle">Hola, soy</span>
+                    <h1 class="hero__title">Miguel Ferreiro</h1>
+                    <h2 class="hero__job">Gerencia de Informática de Dirección General de Tráfico</h2>
+                    <p class="hero__description">
+                        Profesional con más de 10 años de experiencia en la intersección del desarrollo de software y la gestión de sistemas críticos. Especializado en la modernización de aplicaciones legadas y la implementación de soluciones basadas en IA para optimizar la seguridad vial.
+                    </p>
+                    <div class="hero__buttons">
+                        <a href="#proyectos" class="button">Ver Proyectos</a>
+                        <a href="#contacto" class="button button--ghost">Contáctame</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experiencia Profesional -->
+        <section class="experience section" id="experiencia">
+            <h2 class="section__title">Experiencia Profesional</h2>
+            <div class="experience__container container">
+                <div class="timeline">
+                    <!-- Experiencia 1 -->
+                    <div class="timeline__item">
+                        <div class="timeline__content">
+                            <h3 class="timeline__title">Arquitecto de Soluciones Cloud</h3>
+                            <span class="timeline__company">TechDrive Solutions (2020 - Presente)</span>
+                            <p class="timeline__description">Lidero la migración de infraestructuras monolíticas a arquitecturas de microservicios en AWS, mejorando la escalabilidad y reduciendo costes operativos en un 30%.</p>
+                        </div>
+                    </div>
+                    <!-- Experiencia 2 -->
+                    <div class="timeline__item">
+                        <div class="timeline__content">
+                            <h3 class="timeline__title">Desarrollador Frontend Senior</h3>
+                            <span class="timeline__company">Innovatec Agency (2016 - 2020)</span>
+                            <p class="timeline__description">Desarrollo de interfaces interactivas para clientes del sector financiero, utilizando React y D3.js para visualizaciones de datos complejas.</p>
+                        </div>
+                    </div>
+                    <!-- Experiencia 3 -->
+                    <div class="timeline__item">
+                        <div class="timeline__content">
+                            <h3 class="timeline__title">Analista de Sistemas</h3>
+                            <span class="timeline__company">Gobierno Digital (2012 - 2016)</span>
+                            <p class="timeline__description">Análisis y mantenimiento de sistemas de gestión documental, asegurando la integridad y disponibilidad de la información para varios departamentos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formación Académica -->
+        <section class="education section" id="formacion">
+            <h2 class="section__title">Formación Académica</h2>
+            <div class="education__container container grid">
+                <div class="education__card">
+                    <i class='bx bxs-graduation education__icon'></i>
+                    <h3 class="education__title">Máster en Inteligencia Artificial Aplicada</h3>
+                    <span class="education__institution">Universidad Politécnica de Valencia</span>
+                    <span class="education__year">2021</span>
+                </div>
+                <div class="education__card">
+                    <i class='bx bxs-certification education__icon'></i>
+                    <h3 class="education__title">Certificación AWS Solutions Architect</h3>
+                    <span class="education__institution">Amazon Web Services</span>
+                    <span class="education__year">2022</span>
+                </div>
+                <div class="education__card">
+                    <i class='bx bxs-award education__icon'></i>
+                    <h3 class="education__title">Grado en Ingeniería Informática</h3>
+                    <span class="education__institution">Universidad de A Coruña</span>
+                    <span class="education__year">2012</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Habilidades -->
+        <section class="skills section" id="habilidades">
+            <h2 class="section__title">Habilidades Técnicas</h2>
+            <div class="skills__container container">
+                <div class="skills__item">
+                    <div class="skills__header">
+                        <span class="skills__name">JavaScript (ES6+) & TypeScript</span>
+                        <span class="skills__percentage">90%</span>
+                    </div>
+                    <div class="skills__bar"><div class="skills__bar-fill" style="width: 90%;"></div></div>
+                </div>
+                <div class="skills__item">
+                    <div class="skills__header">
+                        <span class="skills__name">React & Next.js</span>
+                        <span class="skills__percentage">85%</span>
+                    </div>
+                    <div class="skills__bar"><div class="skills__bar-fill" style="width: 85%;"></div></div>
+                </div>
+                <div class="skills__item">
+                    <div class="skills__header">
+                        <span class="skills__name">Python & FastAPI</span>
+                        <span class="skills__percentage">75%</span>
+                    </div>
+                    <div class="skills__bar"><div class="skills__bar-fill" style="width: 75%;"></div></div>
+                </div>
+                <div class="skills__item">
+                    <div class="skills__header">
+                        <span class="skills__name">Cloud (AWS & Azure)</span>
+                        <span class="skills__percentage">80%</span>
+                    </div>
+                    <div class="skills__bar"><div class="skills__bar-fill" style="width: 80%;"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proyectos Destacados -->
+        <section class="projects section" id="proyectos">
+            <h2 class="section__title">Proyectos Destacados</h2>
+            <div class="projects__container container grid">
+                <div class="project__card">
+                    <img src="assets/img/project1.svg" alt="Imagen placeholder para proyecto 1" class="project__img">
+                    <div class="project__data">
+                        <h3 class="project__title">Optimizador de Rutas con IA</h3>
+                        <p class="project__description">Aplicación que usa algoritmos genéticos para calcular las rutas de patrullas de tráfico más eficientes en tiempo real.</p>
+                        <span class="project__tech">Tecnologías: Python, FastAPI, Leaflet.js</span>
+                    </div>
+                </div>
+                <div class="project__card">
+                    <img src="assets/img/project2.svg" alt="Imagen placeholder para proyecto 2" class="project__img">
+                    <div class="project__data">
+                        <h3 class="project__title">Dashboard de Siniestralidad</h3>
+                        <p class="project__description">Plataforma interactiva para visualizar y analizar datos de siniestralidad vial, ayudando a identificar puntos negros.</p>
+                        <span class="project__tech">Tecnologías: React, D3.js, Node.js</span>
+                    </div>
+                </div>
+                <div class="project__card">
+                    <img src="assets/img/project3.svg" alt="Imagen placeholder para proyecto 3" class="project__img">
+                    <div class="project__data">
+                        <h3 class="project__title">Asistente Virtual de Multas</h3>
+                        <p class="project__description">Chatbot basado en un LLM para resolver dudas frecuentes sobre sanciones y procedimientos administrativos de tráfico.</p>
+                        <span class="project__tech">Tecnologías: Dialogflow, Next.js, Vercel AI SDK</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formulario de Contacto -->
+        <section class="contact section" id="contacto">
+            <h2 class="section__title">Contacto</h2>
+            <div class="contact__container container">
+                <form class="contact__form" id="contact-form">
+                    <div class="contact__group">
+                        <input type="text" name="name" placeholder="Nombre" class="contact__input" required>
+                        <input type="email" name="email" placeholder="Correo electrónico" class="contact__input" required>
+                    </div>
+                    <textarea name="message" placeholder="Mensaje" class="contact__input" rows="5" required></textarea>
+                    <button type="submit" class="button">Enviar Mensaje</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Prompts Utilizados -->
+        <section class="prompts section" id="prompts">
+            <h2 class="section__title">Historial de Prompts 🧠</h2>
+            <div class="prompts__container container">
+                <details class="prompt__item">
+                    <summary>Prompt 1: Creación inicial de la landing page</summary>
+                    <pre><code># 🧠 PROMPT PARA GEMINI CODE ASSIST (MODO AGENTE) – LANDING PAGE
+
+## 🗒️ Instrucciones de sistema (modo agente)
+
+Actúa como un **desarrollador frontend profesional y creativo**, especializado en **UI/UX**, **accesibilidad**, **animaciones web modernas** y **optimización de rendimiento**.
+
+Tu misión es **crear desde cero una landing page completa de currículum personal**, con **información inventada en todas las secciones**, demostrando **la potencia de la IA Generativa en diseño y desarrollo web**.
+
+&gt; 💡 Este prompt ha sido optimizado con ChatGPT, integrando claridad, innovación, rigor técnico y buenas prácticas de desarrollo moderno.
+
+---
+
+## ⚙️ Objetivo general
+
+Diseñar un **currículum web como landing page única**, con secciones claramente diferenciadas y **toda la información inventada necesaria** para que cada sección se vea completa y profesional.
+
+**Datos personales reales a usar**:
+
+* Nombre: Miguel
+* Apellido: Ferreiro
+* Organismo: Gerencia de Informática de Dirección General de Tráfico
+
+**Requisitos clave**:
+
+* Sitio **responsive**, **documentado**, **atractivo** y **plenamente funcional**.
+* Documentación y comentarios del código **en el idioma activo**, sincronizados con el idioma seleccionado en la interfaz.
+* **Toda la información de cada sección puede ser inventada**, pero debe ser coherente y profesional.
+* Todo el contenido debe estar **contenido en una sola landing page**, organizado en secciones o apartados.
+
+---
+
+## 🎨 Estilo y diseño
+
+* **Estilo moderno, atrevido y expresivo**, sin exceso visual.
+* **Paleta vibrante**, buen contraste y coherencia visual.
+* **Animaciones fluidas** (hover, transiciones, aparición progresiva).
+* **Modo claro/oscuro** con botón visible.
+* **Fuentes sugeridas:** `"Poppins"`, `"Montserrat"`, `"Inter"`.
+* Iconografía o avatar genérico de usuario (imagen de stock o SVG).
+* Navegación tipo SPA con **scroll suave** hacia secciones:
+
+  * Hero / Presentación
+  * Experiencia
+  * Formación
+  * Habilidades
+  * Proyectos
+  * Contacto
+  * Prompts utilizados
+  * Informe final (Markdown dentro de la landing page)
+
+**Mejora de UX y rendimiento**:
+
+* Optimización de imágenes y recursos (`lazy loading`, compresión).
+* Minimización de CSS y JS para rendimiento móvil.
+* Animaciones suaves y no intrusivas.
+
+---
+
+## 📁 Estructura del proyecto
+
+```
+/assets
+  /img       (imágenes de stock o icono genérico de usuario)
+  /css/styles.css
+  /js/script.js
+index.html
+```
+
+**Archivos requeridos**:
+
+* `index.html`: landing page principal con secciones.
+* `styles.css`: variables CSS, animaciones, temas claro/oscuro.
+* `script.js`: control de secciones, validación y animaciones.
+
+---
+
+## 📄 Contenido del sitio (landing page única, con información inventada)
+
+1. **Hero / Presentación**: Nombre, apellido y organismo indicados, breve descripción profesional inventada, botones de cambio de idioma y modo claro/oscuro.
+
+2. **Experiencia profesional**: tarjetas o línea temporal animada, **experiencias inventadas pero verosímiles**.
+
+3. **Formación académica**: estudios y certificaciones inventadas.
+
+4. **Habilidades**: barras o íconos animados, con niveles inventados.
+
+5. **Proyectos destacados**: miniaturas o tarjetas interactivas con hover y descripciones inventadas.
+
+6. **Formulario de contacto**: campos básicos con validación (nombre, correo, mensaje).
+
+7. **Prompts utilizados 🧠**: sección con los prompts literales, usando `&lt;details&gt;` y `&lt;pre&gt;`.
+
+8. **Informe final 📝**: sección dentro de la landing page que incluya:
+
+   * Archivos creados
+   * Tecnologías utilizadas
+   * Justificación de diseño
+   * Estado del despliegue (local / GitHub / Netlify)
+   * Mapa de navegación y decisiones de diseño
+
+9. **Footer**: créditos y redes sociales. Mención destacada:
+
+&gt; ⚙️ **Sitio desarrollado con IA Generativa — Gemini Code Assist.**
+
+*Todo el contenido debe estar en la **misma landing page**, distribuido en secciones diferenciadas, usando **información inventada** donde sea necesario para que la página luzca completa y profesional.*
+
+---
+
+## 💬 Accesibilidad y documentación
+
+* Estructura semántica HTML5.
+* Contraste adecuado entre fondos y textos.
+* Comentarios claros en **el idioma activo**.
+* Navegación accesible por teclado.
+* Código modular, legible y validado.
+
+---
+
+## 📦 Optimización técnica
+
+* Lazy loading de imágenes.
+* Variables CSS (`--bg-color`, `--accent-color`, `--text-color`).
+* Metaetiquetas SEO (`viewport`, `description`, `keywords`).
+* Sin errores en consola.
+* Rendimiento fluido en navegadores modernos.
+
+---
+
+## 🧰 Tareas específicas (modo agente)
+
+1. Planificar la arquitectura completa de la landing page (estructura, temas, secciones).
+2. Generar todos los archivos y carpetas necesarias.
+3. Documentar el código **en el idioma activo**.
+4. Validar funcionalidad, accesibilidad y rendimiento en navegadores principales.
+5. Aplicar iterativamente mejoras de UI, UX, rendimiento y accesibilidad (Vibe Coding).
+6. Crear repositorio **local** con Git:
+
+```bash
+git init
+git add .
+git commit -m "Versión inicial del CV bilingüe en landing page con Gemini Code Assist"
+```
+
+7. Configurar repositorio remoto en GitHub:
+
+```bash
+git remote add origin https://github.com/miferreiro/inap-ia-cv.git
+git push -u origin main
+```
+
+8. Confirmar subida correcta al repositorio.
+9. Indicar pasos para **publicación en Netlify** desde GitHub.
+
+---
+
+## 🎯 Resultado esperado
+
+Una **landing page de currículum, moderna, interactiva y visualmente impresionante**, que combine:
+
+* Claridad y estructura profesional.
+* Originalidad y frescura visual.
+* Funcionamiento técnico sólido y validado.
+* Todo el contenido integrado en una sola landing page en secciones diferenciadas, **con información inventada completa en cada sección**.
+* Informe final incluido dentro de la landing page como sección visible.
+* Aplicación creativa de la información de Miguel Ferreiro y la **Gerencia de Informática de DGT**.
+
+&gt; Si detectas mejoras posibles, ajústalas de forma autónoma, priorizando claridad, creatividad y demostración del potencial real de la IA Generativa.</code></pre>
+                </details>
+                <details class="prompt__item">
+                    <summary>Prompt 2: Corrección de diseño y generación de avatar</summary>
+                    <pre><code>Mejora el diseño ya que el texto no está centrado, inventante una imagen para el usuario y hay problemas al mostrar la linea temporal. Ademas, incluye que se ha usado el siguiente prompt:
+
+# 🧠 PROMPT PARA GEMINI CODE ASSIST (MODO AGENTE) – LANDING PAGE
+
+... (Contenido del prompt anidado) ...</code></pre>
+                </details>
+                <details class="prompt__item">
+                    <summary>Prompt 3: Corrección de centrado y línea temporal</summary>
+                    <pre><code>El contenido sigue sin estar centrado y la seccion de experiencia no se muestra correctamente</code></pre>
+                </details>
+                <details class="prompt__item">
+                    <summary>Prompt 4: Acordeón de prompts y generación de imágenes</summary>
+                    <pre><code>Indica en el prompt en un acordeon y ademas genera bien las imagenes para los proyectos. Indica ademas en la seccion de prompt, todas las indicaciones que te he dado:
+
+- Mejora el diseño ya que el texto no está centrado, inventante una imagen para el usuario y hay problemas al mostrar la linea temporal. Ademas, incluye que se ha usado el siguiente prompt:
+
+- El contenido sigue sin estar centrado y la seccion de experiencia no se muestra correctamente
+
+- Indica en el prompt en un acordeon y ademas genera bien las imagenes para los proyectos. Indica ademas en la seccion de prompt, todas las indicaciones que te he dado</code></pre>
+                </details>
+                <details class="prompt__item">
+                    <summary>Prompt 5: Completar prompts y simplificar imágenes</summary>
+                    <pre><code>Muestra los prompts completos. Genera imagenes más sencillas o un placeholder para mostrar los proyectos. Sigue añadiendo este prompt</code></pre>
+                </details>
+                 <details class="prompt__item">
+                    <summary>Prompt 6: Actualización final y subida a repositorio</summary>
+                    <pre><code>Actualiza el archivo index y realiza la subida al repositorio</code></pre>
+                </details>
+            </div>
+        </section>
+
+        <!-- Informe Final -->
+        <section class="report section" id="informe">
+            <h2 class="section__title">Informe Final 📝</h2>
+            <div class="report__container container">
+                <h3>Archivos Creados</h3>
+                <ul>
+                    <li><code>index.html</code>: Estructura principal de la landing page.</li>
+                    <li><code>/assets/css/styles.css</code>: Estilos, animaciones y temas.</li>
+                    <li><code>/assets/js/script.js</code>: Lógica de interactividad.</li>
+                    <li><code>/assets/img/avatar.svg</code>: Avatar principal.</li>
+                    <li><code>/assets/img/project1.svg</code>: Imagen para proyecto 1.</li>
+                    <li><code>/assets/img/project2.svg</code>: Imagen para proyecto 2.</li>
+                    <li><code>/assets/img/project3.svg</code>: Imagen para proyecto 3.</li>
+                </ul>
+
+                <h3>Tecnologías Utilizadas</h3>
+                <p>HTML5, CSS3 (con variables, Flexbox y Grid), JavaScript (ES6), Google Fonts y Boxicons. Las imágenes son SVG generados dinámicamente.</p>
+
+                <h3>Justificación de Diseño</h3>
+                <p>Se ha optado por un diseño moderno y limpio, con una paleta de colores dual para los modos claro y oscuro. La navegación es de tipo SPA (Single Page Application) con scroll suave para una experiencia de usuario fluida. Las animaciones son sutiles para añadir dinamismo sin distraer. La tipografía (Poppins y Montserrat) se eligió por su legibilidad y estética moderna.</p>
+
+                <h3>Estado del Despliegue</h3>
+                <p>Actualmente, el sitio está configurado para ejecución local. Los siguientes pasos incluyen la subida a un repositorio de GitHub y el despliegue continuo a través de Netlify.</p>
+
+                <h3>Mapa de Navegación y Decisiones de Diseño</h3>
+                <p>La estructura sigue un flujo lógico: presentación, experiencia, credenciales (formación, habilidades), demostraciones (proyectos) y finalmente, interacción (contacto). Se incluyen secciones meta-informativas (prompts, informe) para cumplir con los requisitos del ejercicio. El diseño es "mobile-first", asegurando una correcta visualización en todos los dispositivos.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container container">
+            <p class="footer__credits">⚙️ Sitio desarrollado con IA Generativa — Gemini Code Assist.</p>
+            <div class="footer__social">
+                <a href="#" class="footer__social-link"><i class='bx bxl-github'></i></a>
+                <a href="#" class="footer__social-link"><i class='bx bxl-linkedin'></i></a>
+                <a href="#" class="footer__social-link"><i class='bx bxl-twitter'></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
